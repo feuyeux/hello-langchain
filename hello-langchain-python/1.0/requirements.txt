@@ -16,7 +16,7 @@ websocket-client
 pyaudio
 
 # API clients
-openai==3.60.0
+openai==3.61.0
 openai-harmony==0.0.8
 httpx==0.29.0
 httpx-sse==0.4.3
