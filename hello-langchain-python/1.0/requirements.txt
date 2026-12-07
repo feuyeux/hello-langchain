@@ -4,7 +4,7 @@ langchain==1.5.2
 langchain-community==0.4.2
 langchain-ollama==1.2.0
 langchain-openai==1.8.6
-langgraph==1.2.24
+langgraph==1.2.25
 
 # Utility packages
 python-dotenv==1.2.4
