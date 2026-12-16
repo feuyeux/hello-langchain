@@ -2,7 +2,7 @@ module hello-langchain
 
 go 1.26.0
 
-require github.com/tmc/langchaingo v0.1.16
+require github.com/tmc/langchaingo v0.1.17
 
 require (
 	github.com/Masterminds/goutils v1.1.1 // indirect
